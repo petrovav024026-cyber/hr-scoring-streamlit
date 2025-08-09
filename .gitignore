@@ -1,0 +1,38 @@
+﻿# HR Scoring (Streamlit)
+
+Интерактивный скоринг «резюме vs вакансия»:
+- URL или текст (или файл)
+- Предпросмотр с маскировкой PII
+- Structured Outputs (JSON) от OpenAI
+- По умолчанию ничего не сохраняем
+
+## Локальный запуск
+`ash
+pip install -r requirements.txt
+="sk-..."
+streamlit run streamlit_app.py
+
+cd hr-scoring-streamlit
+dir
+
+cd hr-scoring-streamlit
+dir
+
+cd hr-scoring-streamlit
+dir
+
+# 1. Создаём папки
+mkdir hr-scoring-streamlit
+cd hr-scoring-streamlit
+mkdir .streamlit
+mkdir static
+
+# 2. Записываем .gitignore
+@"
+__pycache__/
+*.pyc
+.venv/
+.env
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
